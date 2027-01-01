@@ -50,8 +50,8 @@ control cabinet layout and technical documentation.
 - [x] Grounding and earthing diagrams
 - [x] Industrial network configuration
 - [x] Motor control and protection circuits
-- [ ] Control cabinet mounting layout (in progress)
-- [ ] Thermal and heat-loss calculations
+- [x] Control cabinet mounting layout
+- [ ] Thermal and heat-loss calculations (in progress)
 - [ ] Final engineering documentation
 - [ ] Final design verification
 
