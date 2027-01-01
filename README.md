@@ -71,11 +71,8 @@ This project was developed as part of my independent
 professional development in EPLAN electrical engineering,
 following the Udemy course:
 
-- Course: [Course Name]
-- Instructor: [Instructor Name]
+- Course: Mastering EPLAN: Course on Electrical Engineering Design
 - Platform: Udemy
-- Course Link: [URL]
-
 
 This is an independent engineering learning and portfolio 
 project, not a commissioned or validated industrial installation.
